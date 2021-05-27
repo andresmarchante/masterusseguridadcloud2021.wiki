@@ -28,6 +28,7 @@
 
 - Seminario sobre tecnología Cloud. 20/5/21. https://213.236.4.181:16444/index.php/s/TSFSjQLGyw7ctua
 - Clase 1. Teoría. 28/05/21.
+  - Bloque 0. Intro. https://213.236.4.181:16444/index.php/s/GP6QDVgvKCwZaD2
   - Bloque 1. Fundamentos Tecnología Cloud.https://213.236.4.181:16444/index.php/s/jIeuL6wLMOly404
   - Bloque 2. Relación tecnología-negocio.https://213.236.4.181:16444/index.php/s/ujvm3jwfB6JAE37
 - Clase 2. Teoría. 29/05/21.
