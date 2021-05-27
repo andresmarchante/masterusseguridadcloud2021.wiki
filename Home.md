@@ -48,13 +48,19 @@ Este año he decidido tener a un alumno para TFM. El contenido del TFM es el sig
 * título del trabajo: /32 endpoint mobility in a multiple DC and L3 DCI environment with SONiC (Software for Open Networking in Cloud) using EVPN-BGP and Multi-VRF BGP multihomed environment.
 * breve descripción del alcance, metodología y resultado (1 párrafo): This job would be desirable to be documented in English, as if student wants, can be published in WW Networking publications/events. The intent of this study is obtaining a /32 automated mobility for MAC addresses (VMs) type 2 routes within a stretched VLAN environment across DCI environment using EVPN-BGP and L3 /32 IP automated mobility (containers using Kubernetes/dockers with BGP at host deployment) using /32 BGP advertisement. The final goal is to have for every single endpoint, regardless is a VM or containerized service) the optimal N-S path due to DC location in every moment, that can be changed due to workload migration between DCs (disaster recovery, active-active load rebalancing and so on). Student should deploy a complete GNS3 simulated environment using SONiC images for switches and linux servers / virtual PCs in virtualized simulated environment and in this scenario should create a test framework for observing the desired results. Expected outcomes are:
 
--	Complete description and working basis regarding technologies used
--	Complete configuration detail and explanations about what and why for every matter
--	Test framework developed with expected results
--	Test results with  commitments observed in the testbed environment
--	Caveats & limitations observed
--	Improvement proposal for further scenarios
+    - Complete description and working basis regarding technologies used
+    - Complete configuration detail and explanations about what and why for every matter
+    - Test framework developed with expected results
+    - Test results with  commitments observed in the testbed environment
+    - Caveats & limitations observed
+    - Improvement proposal for further scenarios
 
+* Puntos clave en aspectos de seguridad:
+    - Segmentation & isolation: multi-VRF definition & multitenancy
+    - Visibility of shared resources: route leaking
+    - QoS + ACLs
+    - DCI encryption
+    - MPBGP, EVPN and VxLAN infrastructure hardening
 
 
 # algunas credenciales importantes para las prácticas:
